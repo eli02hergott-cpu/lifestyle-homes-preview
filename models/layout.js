@@ -53,6 +53,24 @@ function tracedPlan(name,sheet,description,drawings){
         m.material=m.material.clone();m.material.map=oakTexture;m.material.color.set(0xffffff);
       }
     }
+    // Beveled bays and non-rectangular porches follow the same drawing coordinates.
+    for(const [kind,...points] of d.polygons||[]){
+      const shape=new THREE.Shape();
+      for(let i=0;i<points.length;i+=2)shape[i?'lineTo':'moveTo'](points[i]*u,-points[i+1]*u);
+      const slab=new THREE.ExtrudeGeometry(shape,{depth:.37,bevelEnabled:false});
+      slab.rotateX(-Math.PI/2);
+      const color=new THREE.Color(finishes[kind]).convertSRGBToLinear();
+      const material=new THREE.MeshStandardMaterial({color});
+      if(kind==='wood'){
+        material.color.set(0xffffff);material.map=oakTexture;
+        const uv=slab.attributes.uv;
+        for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)/12,-uv.getY(i)/12);
+      }
+      const floor=new THREE.Mesh(slab,material);
+      floor.receiveShadow=true;
+      floor.position.y=-.389;
+      level.floors.add(floor);
+    }
     for(const [kind,a,b,c,e,rot=0] of d.fixtures){
       const x=(a+c)*u/2,z=(b+e)*u/2,w=(c-a)*u,l=(e-b)*u;
       const g=group(level.fixtures,x,0,z,rot);
@@ -98,7 +116,7 @@ function tracedPlan(name,sheet,description,drawings){
           const t=(i+.5)/count-.5;
           const y=kind==='down' ? height-4.4 : height;
           const rise=kind==='down' ? .32 : height;
-          box(g,oak,vertical?0:w*t,y-rise/2,vertical?l*t:0,vertical?w:w/count-.018,rise,vertical?l/count-.018:l);
+          box(g,i%2?oak:0xb38c65,vertical?0:w*t,y-rise/2,vertical?l*t:0,vertical?w:w/count-.018,rise,vertical?l/count-.018:l);
         }
       }else if(kind==='fridge'||kind==='washer'){
         p(a,b,c,e,0,kind==='fridge'?4.35:3.1,metal,level.fixtures,.08);

@@ -21,7 +21,7 @@ const levels=plan.floors.map((f,i)=>{
 el('description').textContent=plan.description;
 el('drawing').href=plan.sheet;
 const camera=new THREE.OrthographicCamera(-40,40,40,-40,.1,1000);
-let renderer, controls;
+let renderer, controls, light;
 function request(){
   if(pending||!renderer)return;
   pending=true;
@@ -59,10 +59,18 @@ function frame(view) {
   const floor=plan.floors[active], aspect=stage.clientWidth/stage.clientHeight;
   const vector={angle:[-.34,1,.62],top:[0,1,.000001],front:[0,.83,1],back:[0,.83,-1]}[view];
   const center=new THREE.Vector3(...floor.center);
+  // Keep the sun and shadow map centered on the selected drawing, including
+  // upper floors that sit far from the origin on multi-plan sheets.
+  light.target.position.copy(center);
+  light.position.copy(center).add(new THREE.Vector3(-32,78,26));
+  const reach=Math.hypot(floor.width,floor.depth)/2+6;
+  Object.assign(light.shadow.camera,{left:-reach,right:reach,top:reach,bottom:-reach});
+  light.shadow.camera.updateProjectionMatrix();
   camera.position.copy(center).addScaledVector(new THREE.Vector3(...vector),100);
   controls.target.copy(center);
   camera.zoom=1;
   controls.update();
+  camera.updateMatrixWorld(true);
   // Fit all corners of the cutaway in the stage, even in a narrow iframe.
   const bounds=new THREE.Box3();
   for(const x of [-1,1])for(const y of [-1,1])for(const z of [-1,1]){
@@ -70,8 +78,10 @@ function frame(view) {
     bounds.expandByPoint(point.applyMatrix4(camera.matrixWorldInverse));
   }
   const extent=bounds.getSize(new THREE.Vector3());
-  const h=Math.max(extent.y,extent.x/aspect)*.55;
+  const inset=stage.clientWidth<650?Math.min(58,stage.clientHeight*.21):0;
+  const h=Math.max(extent.y/(1-inset/stage.clientHeight),extent.x/aspect)*.55;
   camera.left=-h*aspect;camera.right=h*aspect;camera.top=h;camera.bottom=-h;
+  camera.setViewOffset(stage.clientWidth,stage.clientHeight,0,-inset/2,stage.clientWidth,stage.clientHeight);
   camera.updateProjectionMatrix();
   request();
 }
@@ -115,8 +125,8 @@ async function start(){
   controls.addEventListener('change',request);
   controls.addEventListener('start',()=>document.querySelectorAll('.views button').forEach(b=>b.setAttribute('aria-pressed',false)));
   scene.add(new THREE.HemisphereLight(0xfffbf3,0xe2dbd3,.57));
-  const light=new THREE.DirectionalLight(0xfff7ea,.57);
-  light.position.set(-16,78,6);light.target.position.set(28,0,-28);
+  light=new THREE.DirectionalLight(0xfff7ea,.57);
+
   light.castShadow=true;light.shadow.mapSize.set(2048,2048);
   Object.assign(light.shadow.camera,{left:-46,right:46,top:46,bottom:-46,near:.1,far:190});
   light.shadow.camera.updateProjectionMatrix();light.shadow.bias=-.00014;light.shadow.normalBias=.035;

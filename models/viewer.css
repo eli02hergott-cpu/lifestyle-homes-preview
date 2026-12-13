@@ -27,13 +27,23 @@ p{margin:0;color:#485654;font-size:14px}
 a{color:#801e26;font-weight:600;text-underline-offset:4px}
 .guide{font-size:13px;border-top:1px solid #dedfd9;padding-top:16px}
 @media(max-width:760px){
- main{grid-template-columns:1fr;grid-template-rows:minmax(310px,70dvh) 1fr}
+ main{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) clamp(148px,30dvh,216px)}
  aside{padding:14px;gap:12px;border-left:0;border-top:1px solid #ddd}
  header{display:none}
  .views{grid-template-columns:repeat(4,1fr)}
  .views button{font-size:13px;padding:0 2px}
  #layers{grid-template-columns:1fr 1fr;font-size:14px}
  #labels span{font-size:10px;padding:2px 4px}
- #levels{top:8px;left:8px}
- #zoom{bottom:8px;right:8px}
+ #levels{top:8px;left:8px;max-width:calc(100% - 16px);overflow:auto}
+ #levels button{flex:none;padding:0 10px}
+ #zoom{bottom:auto;top:8px;right:8px}
+ #zoom button{width:34px;padding:0}
+ #levels{max-width:calc(100% - 104px)}
+ #levels button{padding:0 7px;font-size:13px}
+}
+
+@media(max-width:760px) and (max-height:420px){
+ main{grid-template-columns:minmax(0,1fr) 180px;grid-template-rows:1fr}
+ .views,#layers{grid-template-columns:1fr 1fr}
+ #layers{grid-template-columns:1fr}
 }
