@@ -84,8 +84,8 @@ function tracedPlan(name,sheet,description,drawings){
       const g=group(level.fixtures,x,0,z,rot);
       const vertical=l>w;
       if(['counter','vanity','island'].includes(kind)){
-        p(a,b,c,e,0,2.88,kind==='island'?0x4b635f:0xd9d0bf);
-        p(a-1,b-1,c+1,e+1,2.88,.15,0xf4f1eb);
+        box(g,kind==='island'?0x4b635f:0xd9d0bf,0,1.44,0,w,2.88,l);
+        box(g,0xf4f1eb,0,2.955,0,w+2*u,.15,l+2*u);
         if(kind==='vanity'){
           const n=Math.max(w,l)>5.2?2:1;
           for(let i=0;i<n;i++){
