@@ -15,7 +15,7 @@ const file = (id) => `${base}${id}${big ? "" : "-4k"}.jpg`;
 
 const close = () => {
   if (parent !== window) parent.postMessage({ type: "tour:close" }, location.origin);
-  else location.href = "/lifestyle-homes-preview/townhomes/calhoun-place#tour";
+  else location.href = "/townhomes/calhoun-place#tour";
 };
 $("#tClose").addEventListener("click", close);
 addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
