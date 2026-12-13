@@ -47,3 +47,8 @@ a{color:#801e26;font-weight:600;text-underline-offset:4px}
  .views,#layers{grid-template-columns:1fr 1fr}
  #layers{grid-template-columns:1fr}
 }
+@media(max-width:760px){
+ #levels:has(button:nth-child(3)){max-width:calc(100% - 16px)}
+ #levels:has(button:nth-child(3)) button{font-size:12px;padding:0 6px}
+ #stage:has(#levels button:nth-child(3)) #zoom{top:auto;bottom:8px}
+}
