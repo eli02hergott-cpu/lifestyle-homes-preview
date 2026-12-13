@@ -1,5 +1,5 @@
 const plan=tracedPlan("Carolina II","../img/2025-02-carolina-ii-floor-plans-scaled-2560.webp",
-"Carolina II 2694 drawing with the four-bedroom upper floor, loft and open great room. The listing gives 3,696 sq ft. The extra bedroom and bath option is excluded. Furniture and finishes are illustrative.",[{
+"The Carolina II 2694 drawing shows four bedrooms, a loft and a two-story great room. The optional extra bedroom and full bath are excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.9,
 bounds:[10,8,449,696],

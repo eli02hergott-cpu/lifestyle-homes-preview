@@ -4,6 +4,21 @@ function tracedPlan(name,sheet,description,drawings){
   const {box,group,drum,bed,table,lounge,plant,sofa,rug}=Interiors;
   const walls=0xf5f1e8, oak=0xa07b58,top=0x303b3b,metal=0x919b9b;
   const finishes={wood:0xcaa783,carpet:0xd6c9b6,tile:0xd2d4d0,concrete:0xb7b3aa,deck:0xb19980};
+  function floorFinish(mesh,kind){
+    const repeat={wood:12,deck:8,carpet:6,tile:6}[kind];
+    if(!repeat)return;
+    // Use the same texture origin across adjoining rectangles and angled bays.
+    const geometry=mesh.geometry=mesh.geometry.clone();
+    const {position,uv}=geometry.attributes;
+    for(let j=0;j<position.count;j++){
+      uv.setXY(j,(mesh.position.x+position.getX(j))/repeat,(mesh.position.z+position.getZ(j))/repeat);
+    }
+    if(kind==='wood'){
+      mesh.material=mesh.material.clone();
+      mesh.material.map=oakTexture;
+      mesh.material.color.set(0xffffff);
+    }else Interiors.finish(mesh,kind);
+  }
   function trace(level,d){
     const u=1/d.scale, thickness=d.thickness||.39;
     const p=(a,b,c,e,y,h,color,parent=level.fixtures,r=0)=>{
@@ -46,12 +61,7 @@ function tracedPlan(name,sheet,description,drawings){
     for(const [i,[kind,a,b,c,e]] of d.finishes.entries()){
       const y=-.015+i*.001;
       const m=p(a,b,c,e,y-.37,.37,finishes[kind],level.floors);
-      if(kind==='wood'){
-        const uv=m.geometry.attributes.uv,pos=m.geometry.attributes.position;
-        m.geometry=m.geometry.clone();
-        for(let j=0;j<uv.count;j++)m.geometry.attributes.uv.setXY(j,pos.getX(j)/12,pos.getZ(j)/12);
-        m.material=m.material.clone();m.material.map=oakTexture;m.material.color.set(0xffffff);
-      }
+      floorFinish(m,kind);
     }
     // Beveled bays and non-rectangular porches follow the same drawing coordinates.
     for(const [kind,...points] of d.polygons||[]){
@@ -62,12 +72,8 @@ function tracedPlan(name,sheet,description,drawings){
       slab.rotateX(-Math.PI/2);
       const color=new THREE.Color(counter?0xd9d0bf:finishes[kind]).convertSRGBToLinear();
       const material=new THREE.MeshStandardMaterial({color});
-      if(kind==='wood'){
-        material.color.set(0xffffff);material.map=oakTexture;
-        const uv=slab.attributes.uv;
-        for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)/12,-uv.getY(i)/12);
-      }
       const floor=new THREE.Mesh(slab,material);
+      floorFinish(floor,kind);
       floor.receiveShadow=true;
       if(counter){
         floor.scale.y=2.88/.37;
@@ -85,7 +91,17 @@ function tracedPlan(name,sheet,description,drawings){
       const vertical=l>w;
       if(['counter','vanity','island'].includes(kind)){
         box(g,kind==='island'?0x4b635f:0xd9d0bf,0,1.44,0,w,2.88,l);
-        box(g,0xf4f1eb,0,2.955,0,w+2*u,.15,l+2*u);
+        Interiors.finish(box(g,0xf8f4ee,0,2.955,0,w+2*u,.15,l+2*u,.045),'stone');
+        const run=Math.max(w,l),panels=Math.max(1,Math.round(run/2.1));
+        const cabinet=group(g,0,0,0,vertical?90:0);
+        const depth=Math.min(w,l)/2;
+        for(let i=0;i<panels;i++){
+          const offset=(i+.5-panels/2)*run/panels;
+          for(const side of [-1,1]){
+            box(cabinet,kind==='island'?0x526b65:0xe6dfd3,offset,1.55,side*(depth+.025),run/panels-.05,2.38,.05);
+            box(cabinet,0xb0915a,offset,2.36,side*(depth+.088),.48,.06,.08);
+          }
+        }
         if(kind==='vanity'){
           const n=Math.max(w,l)>5.2?2:1;
           for(let i=0;i<n;i++){
@@ -100,12 +116,20 @@ function tracedPlan(name,sheet,description,drawings){
       }else if(kind==='sink'){
         p(a,b,c,e,3.035,.055,metal);
         p(a+2,b+2,c-2,e-2,3.09,.03,0xd5e1df);
+        const tap=group(g,0,0,0,vertical?90:0);
+        const edge=Math.min(w,l)*.43;
+        drum(tap,metal,0,3.44,-edge,.062,.78);
+        box(tap,metal,0,3.8,-edge*.52,.11,.11,edge+.06,.05);
+        drum(tap,metal,0,3.13,0,.12,.035);
       }else if(kind==='range'){
         p(a,b,c,e,3.03,.07,0x30363a);
         for(let i of [-.24,.24])for(let j of [-.24,.24])drum(g,metal,i*w,3.116,j*l,.35,.03);
       }else if(kind==='tub'||kind==='shower'){
         p(a,b,c,e,0,kind==='tub'?1.6:.28,0xf8f7ee,level.fixtures,.12);
         p(a+3,b+3,c-3,e-3,kind==='tub'?1.6:.28,.045,0xbad1ce,level.fixtures,.02);
+        if(kind==='tub'){
+          drum(g,metal,0,1.66,vertical?l*.32:0,.095,.035);
+        }
         if(kind==='shower'){
           const glass=p(a,b,c,e,.33,3.55,0xadd7da);
           glass.material=glass.material.clone();glass.material.transparent=true;glass.material.opacity=.28;

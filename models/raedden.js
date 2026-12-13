@@ -1,5 +1,5 @@
 const plan=tracedPlan("Raedden","../img/2025-02-raedden-floor-plans-2000.webp",
-"Standard three-bedroom upper level with the tub and shower combination. The sitting room and alternate shower plans are excluded. Furniture and finishes are illustrative.",[{
+"The standard upper floor has three bedrooms and a combined tub and shower. The alternate sitting room is excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:12.72,
 bounds:[60,147,451,792],

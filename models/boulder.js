@@ -1,5 +1,5 @@
 const plan=tracedPlan("Boulder","../img/2025-02-boulder-floor-plans-1542.webp",
-"Five bedrooms including the upstairs guest suite. The main floor includes the den, sitting room and rear porch. The pantry is beneath the return stair. The foyer is open to the second floor. Furniture and finishes are illustrative.",[{
+"The five-bedroom layout includes the upstairs guest suite, main-floor den and primary sitting room. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.6,
 bounds:[5,21,656,805],

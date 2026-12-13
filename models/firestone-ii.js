@@ -1,5 +1,5 @@
 const plan=tracedPlan("Firestone II","../img/2025-02-firestone-iii-floorplans-1800.webp",
-"Six-bedroom layout with a three-car garage, standard kitchen, two primary closets and optional rear porch. Furniture and finishes are illustrative.",[{
+"The six-bedroom layout includes two primary closets, the standard kitchen and the optional rear porch. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:8.95,
 bounds:[4,5,508,524],

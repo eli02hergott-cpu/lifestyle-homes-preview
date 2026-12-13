@@ -1,5 +1,5 @@
 const plan=tracedPlan("Sawgrass","../img/2025-02-sawgrass-1-floor-plan-1581.webp",
-"The bonus room serves as Bedroom 4 with the optional third full bath. Includes the rear porch and side-entry garage. Furniture and finishes are illustrative.",[{
+"The bonus room includes the optional third full bath. The side-entry garage and rear porch are shown. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.45,
 bounds:[13,65,665,835],

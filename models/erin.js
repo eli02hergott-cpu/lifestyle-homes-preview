@@ -1,5 +1,5 @@
 const plan=tracedPlan("Erin","../img/2025-02-erin-floor-plan-copy-1463.webp",
-"The drawing totals 3,580 sq ft and the listing gives 3,585. This view includes the standard kitchen and optional covered rear porch. Furniture and finishes are illustrative.",[{
+"The standard kitchen and optional covered rear porch are shown. The drawing lists 3,580 heated sq ft. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.33,
 bounds:[194,4,749,721],

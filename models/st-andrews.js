@@ -1,5 +1,5 @@
 const plan=tracedPlan("St. Andrews","../img/2025-02-st-andrews-floor-plan-1552.webp",
-"St. Andrews II drawing with three bedrooms on the main floor and a fourth bedroom, bath and bonus room upstairs. Furniture and finishes are illustrative.",[{
+"The St. Andrews II sheet shows three bedrooms downstairs and Bedroom 4, a full bath and a bonus room upstairs. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:11.6,
 bounds:[16,13,647,876],

@@ -1,5 +1,5 @@
 const plan=tracedPlan("Lilly","../img/2025-02-lilly-floorplan-2600.webp",
-"Standard four-bedroom layout with the powder room shown on the drawing. The listing counts two full baths. The optional bonus level and basement are excluded. Furniture and finishes are illustrative.",[{
+"The main floor includes four bedrooms and a powder room. The optional bonus room and basement are excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.57,
 bounds:[306,15,820,565],

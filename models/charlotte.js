@@ -1,5 +1,5 @@
 const plan=tracedPlan("Charlotte","../img/2025-02-charlotte-home-plan-1-1920.webp",
-"This tour follows the Charlotte 3120 drawing on this page. It shows the standard kitchen, golf-cart bay and upstairs bonus room. The listing gives 3,091 sq ft. Furniture and finishes are illustrative.",[{
+"The Charlotte 3120 includes the standard kitchen, golf-cart bay and upstairs bonus room. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.0,
 bounds:[247,62,762,870],
@@ -22,5 +22,5 @@ openings:[[842,213,871,213,"door"],[1292,213,1322,213,"door"],[831,308,831,337],
 finishes:[["carpet",831,213,983,349],["carpet",983,233,1007,296],["tile",831,349,926,402],["carpet",831,402,889,461],["carpet",926,349,1043,389],["carpet",1043,349,1189,389],["carpet",1189,213,1332,402],["tile",1229,349,1332,411],["carpet",889,389,985,539],["carpet",985,389,1043,412],["carpet",878,539,997,775],["carpet",997,614,1043,720],["carpet",1082,389,1121,395],["carpet",1066,495,1099,523],["carpet",1134,495,1167,523],["carpet",1043,456,1121,495]],
 fixtures:[["down",1046,389,1080,456,180],["down",1084,395,1119,456],["tub",835,352,858,399],["wc",864,375,883,399,180],["vanity",891,380,923,399],["tub",1233,352,1256,399],["wc",1262,384,1284,407,180],["vanity",1291,390,1328,407]],
 furniture:[["bed",893,305,180,4.5],["bed",1264,303,180,3.4,10907457],["bed",922,657,90,5],["desk",935,750,180,5],["plant",849,256],["plant",1315,272],["plant",979,562]],
-labels:[["Bedroom 2",905,291],["Bedroom 3",1261,290],["Bonus bedroom",936,647],["Bath 2",879,377],["Bath 3",1285,379],["Landing",1071,367],["Closet",862,432]]
+labels:[["Bedroom 2",905,291],["Bedroom 3",1261,290],["Bonus room",936,647],["Bath 2",879,377],["Bath 3",1285,379],["Landing",1071,367],["Closet",862,432]]
 }]);

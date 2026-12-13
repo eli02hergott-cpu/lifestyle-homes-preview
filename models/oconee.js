@@ -1,5 +1,5 @@
 const plan=tracedPlan("Oconee","../img/2025-02-oconee-floor-plans-1925.webp",
-"Four bedrooms upstairs, with the standard kitchen, covered rear porch and two-car garage. Furniture and finishes are illustrative.",[{
+"All four bedrooms are upstairs. The main floor includes the standard kitchen and covered rear porch. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:12.64,
 bounds:[37,34,554,810],

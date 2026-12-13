@@ -1,5 +1,5 @@
 const plan=tracedPlan("Eaton","../img/2025-02-eaton-floor-plans-copy-1800.webp",
-"Bonus-room option with the alternate stairs and laundry. The fourth bed and third full bath are upstairs. The front study is shown as an office. Furniture and finishes are illustrative.",[{
+"The optional bonus room and third bath use the alternate stair and laundry layout. The study remains an office. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:11.45,
 bounds:[14,10,674,814],
@@ -23,5 +23,5 @@ openings:[[1258,575,1258,600,"door"],[1106,628,1106,650,"door"],[1126,807,1160,8
 finishes:[["carpet",1106,563,1258,784],["carpet",1106,784,1180,807],["tile",1120,458,1183,563]],
 fixtures:[["down",1185,459,1224,563,180],["tub",1124,462,1180,492],["wc",1124,497,1152,518,90],["vanity",1124,523,1143,558]],
 furniture:[["bed",1208,699,-90,5],["plant",1126,747]],
-labels:[["Bonus bedroom",1184,680],["Bath 3",1151,507]]
+labels:[["Bonus room",1184,680],["Bath 3",1151,507]]
 }]);

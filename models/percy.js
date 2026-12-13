@@ -1,5 +1,5 @@
 const plan=tracedPlan("Percy","../img/2025-02-percy-2486-fpls-scaled-2560.webp",
-"The 2,486 sq ft drawing shows a two-car garage with a golf-cart door. The listing says one car. The bonus room is furnished as Bedroom 4. Furniture and finishes are illustrative.",[{
+"The two-car garage includes a golf-cart door. The upstairs bonus room is furnished for guests. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:13.65,
 bounds:[11,7,652,862],
@@ -21,6 +21,6 @@ openings:[[1159,182,1187,182],[1224,182,1251,182,"door"],[1287,182,1316,182],[13
 finishes:[["carpet",710,400,871,586],["carpet",784,368,871,400],["carpet",871,368,976,496],["carpet",976,419,1145,469],["carpet",1145,368,1215,561],["carpet",1215,368,1329,400],["carpet",1146,182,1329,368],["tile",976,469,1145,561],["tile",976,561,1114,586],["carpet",1196,469,1228,561],["carpet",1091,586,1261,854],["carpet",1114,561,1261,586],["carpet",1261,641,1329,762]],
 fixtures:[["down",980,371,1137,416],["tub",980,473,1015,538],["wc",980,549,1014,580,90],["vanity",1118,474,1140,557]],
 furniture:[["bed",810,524,180,5],["bed",1207,268,90,5,11172940],["bed",1176,792,180,5],["sofa",1297,699,-90,4],["plant",893,391],["plant",1115,613]],
-labels:[["Bedroom 2",792,500],["Bedroom 3",1234,275],["Bonus bedroom",1173,707],["Bath 2",1056,511],["Landing",938,460]],
+labels:[["Bedroom 2",792,500],["Bedroom 3",1234,275],["Bonus room",1173,707],["Bath 2",1056,511],["Landing",938,460]],
 posts:[[1139,418]]
 }]);

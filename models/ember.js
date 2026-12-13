@@ -1,5 +1,5 @@
 const plan=tracedPlan("Ember","../img/2025-02-ember-floor-plans-793.webp",
-"Two-car version with the optional shared bath between Bedrooms 2 and 3 and a full bath off the upstairs bonus room. The four bedrooms are on the main floor. Furniture and finishes are illustrative.",[{
+"The two-car layout includes the optional shared bath between Bedrooms 2 and 3 and the bath off the bonus room. All bedrooms are downstairs. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:7.76,
 bounds:[287,86,772,670],

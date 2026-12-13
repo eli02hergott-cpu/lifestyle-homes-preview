@@ -1,5 +1,5 @@
 const plan=tracedPlan("Berin II","../img/2025-02-berin-1-and-2-floor-plans-1575.webp",
-"This tour shows the extended 2,620 sq ft option with a three-car garage and an upstairs bath. The listing describes the 2,591 sq ft version with golf-cart parking. Furniture and finishes are illustrative.",[{
+"This is the extended 2,620 sq ft option with a three-car garage and an upstairs bath. See the three-car inset on the shared Berin drawing. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:8.05,
 bounds:[66,37,530,683],

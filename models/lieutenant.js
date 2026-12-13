@@ -1,5 +1,5 @@
 const plan=tracedPlan("Lieutenant","../img/2025-02-lieutenant-floor-plan-1-1800.webp",
-"Five bedrooms with the optional rear porch. The downstairs study stays separate from Bedroom 5. The primary suite includes the open office nook. Furniture and finishes are illustrative.",[{
+"The optional rear porch is included. The downstairs study is separate from Bedroom 5. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.97,
 bounds:[148,9,728,622],

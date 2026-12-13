@@ -1,5 +1,5 @@
 const plan=tracedPlan("Murray","../img/2025-02-murray-210-fpl-scaled-2560.webp",
-"The bonus room is furnished as Bedroom 4 with its own bath and closet. The 2,310 sq ft sheet labels the garage for three cars and shows a separate golf-cart door. The listing gives two cars plus a cart. Furniture and finishes are illustrative.",[{
+"The drawing labels the garage for three cars with a golf-cart door. The upstairs bonus room includes a bath and closet. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:12.4,
 bounds:[16,10,663,1073],

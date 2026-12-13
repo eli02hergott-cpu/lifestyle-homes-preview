@@ -1,5 +1,5 @@
 const plan=tracedPlan("Shannon","../img/2025-02-shannon-floorplan-1800.webp",
-"Two-car layout with all four bedrooms on the main floor. The upstairs bonus-room drawing includes Bath 4 in addition to the three listed baths. The optional basement is excluded. Furniture and finishes are illustrative.",[{
+"All four bedrooms are on the main floor. Bath 4 is off the upstairs bonus room. The two-car layout excludes the optional basement. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:8.63,
 bounds:[277,1,800,545],

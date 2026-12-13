@@ -1,5 +1,5 @@
 const plan=tracedPlan("Aspen with FROG","../img/2025-02-aspen-floor-plan-1920.webp",
-"Aspen 1635 drawing with the finished room over the garage, Bedroom 4 and Bath 3. Both Aspen listings use this layout. Furniture and finishes are illustrative.",[{
+"The Aspen 1635 plan includes 607 additional heated sq ft upstairs for the optional fourth bedroom, third bath and finished room over the garage. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:14.95,
 bounds:[90,8,681,1024],

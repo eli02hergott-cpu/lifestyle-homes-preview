@@ -1,5 +1,5 @@
 const plan=tracedPlan("Kirkwood","../img/2025-02-kirkwood-ii-floor-plan-1345.webp",
-"Five-bedroom Kirkwood 2576 with a loft and separate bonus room. The primary bath uses the standard shower. Furniture and finishes are illustrative.",[{
+"The five-bedroom layout includes a loft, separate bonus room and standard primary shower. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:13.68,
 bounds:[18,10,581,855],

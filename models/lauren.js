@@ -1,5 +1,5 @@
 const plan=tracedPlan("Lauren","../img/2025-02-lauren-floor-plan-1800.webp",
-"The main floor has the primary suite, screened porch and two-car garage shown on the plan. Three bedrooms, two baths and the family room are on the lower level. Furniture and finishes are illustrative.",[{
+"The main floor includes the primary suite, screened porch and two-car garage. The finished lower level includes three bedrooms and two full baths. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.18,
 bounds:[717,36,1323,851],

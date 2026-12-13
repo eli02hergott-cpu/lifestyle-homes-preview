@@ -1,5 +1,5 @@
 const plan=tracedPlan("Patriot","../img/2025-02-patriot-floor-plan-997.webp",
-"Six bedrooms with Bedroom 2 on the main floor. Includes the optional rear porch, standard kitchen and upstairs laundry. Furniture and finishes are illustrative.",[{
+"Bedroom 2 is downstairs. The standard kitchen, optional rear porch and upstairs laundry are shown. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:7.38,
 bounds:[12,17,434,446],

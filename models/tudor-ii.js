@@ -1,5 +1,5 @@
 const plan=tracedPlan("Tudor II","../img/2025-02-tudor-ii-floor-plan-768.webp",
-"Tudor II, 4,387 sq ft. The side-entry garage, screened porch and upstairs bonus room follow the builder’s drawing. The two-story foyer is open above. Furniture and finishes are illustrative.",[{
+"The three-car side-entry garage, screened porch and upstairs bonus room are shown. The foyer is open to the second floor. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.28,
 bounds:[69,23,646,817],

@@ -1,5 +1,5 @@
 const plan=tracedPlan("Daphne","../img/2025-02-daphne-floor-plans-1800.webp",
-"Elevation A with the standard five-bedroom layout, two full baths and a powder room. Basement and alternate layouts excluded. Furniture and finishes are illustrative.",[{
+"Elevation A includes the standard four-bedroom upper floor. The primary suite and powder room are downstairs. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.8,
 bounds:[210,7,564,489],
@@ -9,7 +9,7 @@ openings:[[232,72,295,72],[309,72,337,72,"door"],[452,13,516,13],[558,150,558,19
 finishes:[["wood",216,72,558,293],["wood",343,13,558,72],["carpet",408,13,558,144],["tile",343,13,408,46],["tile",408,144,558,234],["tile",408,234,467,293],["carpet",467,234,558,293],["wood",216,293,370,436],["wood",216,436,328,484],["concrete",370,293,558,484],["concrete",328,436,370,476],["concrete",214,12,343,72]],
 fixtures:[["wc",346,18,369,41,90],["vanity",389,17,404,41],["steps",373,97,405,210],["wc",414,177,433,199,180],["vanity",441,175,458,231],["tub",525,147,555,194],["washer",442,240,464,263],["washer",442,265,464,289],["counter",219,364,237,481],["counter",219,364,269,385],["sink",220,416,236,443],["counter",305,425,325,481],["range",305,441,325,467],["fridge",297,391,325,422]],
 furniture:[["bed",514,78,-90,6],["lounge",292,156,90],["dining",272,295,90,5],["plant",235,92],["plant",238,335],["sofa",277,32,0,6],["plant",320,26],["plant",427,124]],
-labels:[["Family room",284,150],["Primary suite",485,83],["Primary bath",490,190],["Dining",275,291],["Kitchen",268,423],["Garage",464,398],["Laundry",434,267],["Closet",510,266],["Foyer",350,375],["Rear porch",272,46]],
+labels:[["Family room",284,150],["Primary suite",485,83],["Primary bath",490,190],["Dining",275,291],["Kitchen",268,423],["Garage",464,398],["Powder",374,30],["Laundry",434,267],["Closet",510,266],["Foyer",350,375],["Rear porch",272,46]],
 diagonals:[[343,72,347,76],[365,92,370,97]],
 posts:[[220,17],[220,234],[328,234]]
 },{

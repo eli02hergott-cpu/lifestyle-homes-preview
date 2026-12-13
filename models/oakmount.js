@@ -1,5 +1,5 @@
 const plan=tracedPlan("Oakmount","../img/2025-02-oakmount-floor-plans-1800.webp",
-"Four bedrooms, two full baths and a powder room. Includes the upstairs bonus room. Optional basement and third full bath excluded. Furniture and finishes are illustrative.",[{
+"The upper floor includes the bonus room. The optional basement and third full bath are excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.16,
 bounds:[238,12,710,584],

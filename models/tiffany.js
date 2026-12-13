@@ -1,5 +1,5 @@
 const plan=tracedPlan("Tiffany","../img/2025-02-tiffany-floor-plans-3-1800.webp",
-"Tiffany 1993, Elevation A. This view includes the optional third full bath off Bedroom 4 and the downstairs powder room. The optional fireplace and porch extension are excluded. Furniture and finishes are illustrative.",[{
+"Elevation A includes the optional third full bath off Bedroom 4 and the downstairs powder room. The optional fireplace and porch extension are excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:11.62,
 bounds:[165,48,583,603],

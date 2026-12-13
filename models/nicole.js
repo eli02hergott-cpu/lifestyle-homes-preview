@@ -1,5 +1,5 @@
 const plan=tracedPlan("Nicole","../img/2025-02-nicole-floor-plan-1021.webp",
-"Nicole uses the Courtyard 2725 drawing. The bonus room is furnished as Bedroom 3. The drawing shows a shared side-entry garage with three door openings. Furniture and finishes are illustrative.",[{
+"The Courtyard 2725 drawing shows two bedrooms and a bonus room furnished for guests. The garage has three side openings. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:8.31,
 bounds:[7,12,484,695],
@@ -21,5 +21,5 @@ openings:[[678,401,704,401],[745,422,795,422],[997,310,997,330],[816,530,816,583
 finishes:[["carpet",722,320,817,422],["carpet",817,260,997,393],["carpet",800,289,817,320],["tile",923,260,997,349],["carpet",858,393,955,675],["carpet",816,522,858,592]],
 fixtures:[["down",745,292,799,317,180],["wc",950,263,963,282],["tub",975,264,994,301],["vanity",928,332,993,346]],
 furniture:[["bed",764,371,90,5],["bed",906,637,180,5],["desk",840,556,90,4],["plant",940,515]],
-labels:[["Bedroom 2",774,369],["Loft",865,289],["Bath 2",961,319],["Bedroom 3",908,537],["Closet",963,372]]
+labels:[["Bedroom 2",774,369],["Loft",865,289],["Bath 2",961,319],["Bonus room",908,537],["Closet",963,372]]
 }]);

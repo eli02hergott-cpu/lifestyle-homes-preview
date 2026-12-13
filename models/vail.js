@@ -1,5 +1,5 @@
 const plan=tracedPlan("Vail","../img/2025-02-vail-floor-plan-1534.webp",
-"Vail 2452 with the angled three-car garage and upstairs bonus room. The basement tab shows the unfinished layout on the sheet. Bedrooms 5 and 6 and Bath 4 are proposed spaces outside the four-bedroom listing. Furniture and finishes are illustrative.",[{
+"This plan includes the angled three-car garage and upstairs bonus room. Proposed Bedrooms 5 and 6 and Bath 4 in the unfinished basement are excluded from the counts. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:7.3,
 bounds:[1,5,623,671],

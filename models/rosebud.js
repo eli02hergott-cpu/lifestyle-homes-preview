@@ -1,5 +1,5 @@
 const plan=tracedPlan("Rosebud","../img/2025-02-rosebud-floor-plans-1800.webp",
-"The 3,721 sq ft total includes the builder’s 1,091 sq ft basement plan with an additional bath and lower garage. The website sheet shows the two upper levels. Furniture and finishes are illustrative.",[{
+"The 3,721 sq ft plan includes a finished 1,091 sq ft basement with a full bath and single garage. The two-car garage is on the main floor. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:12.1,
 bounds:[1,12,662,578],

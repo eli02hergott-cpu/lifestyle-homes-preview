@@ -1,5 +1,5 @@
 const plan=tracedPlan("Brittany","../img/2025-02-brittany-brittany-floor-plans-scaled-2560.webp",
-"Brittany 1828 with Bedroom 4 in place of the sitting room. This drawing has four bedrooms, two full baths and a powder room. The listing gives five bedrooms and two baths. Furniture and finishes are illustrative.",[{
+"The four-bedroom option uses Bedroom 4 in place of the sitting room. The powder room is downstairs. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:13.8,
 bounds:[24,6,528,697],

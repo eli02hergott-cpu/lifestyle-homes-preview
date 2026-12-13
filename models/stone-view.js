@@ -1,5 +1,5 @@
 const plan=tracedPlan("Stone View","../img/2025-02-stone-view-floor-plan-1421.webp",
-"Three-bedroom layout with the optional rear porch. The primary suite uses the standard bedroom without the sitting-room extension. Furniture and finishes are illustrative.",[{
+"The optional rear porch is shown with the standard primary bedroom. The sitting room is excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:16.9,
 bounds:[75,105,682,886],

@@ -1,5 +1,5 @@
 const plan=tracedPlan("Callaway","../img/2025-02-calloway-floorplans-1-1800.webp",
-"Six bedrooms and a three-car garage. Bedroom 6 and Bath 4 are on the main floor. Includes the standard kitchen and patio. Furniture and finishes are illustrative.",[{
+"Bedroom 6 and Bath 4 are downstairs. The standard kitchen and patio are shown. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.43,
 bounds:[10,3,591,564],

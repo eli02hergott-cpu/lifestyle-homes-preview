@@ -1,5 +1,5 @@
 const plan=tracedPlan("Mint Julep","../img/2025-03-clairborne-d-mint-julep-fp-2000.webp",
-"Three-bedroom layout with the standard kitchen and primary bath. The optional bonus floor is excluded. Furniture and finishes are illustrative.",[{
+"The flex room serves as Bedroom 3. The standard kitchen and primary bath are shown without the optional bonus floor. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.88,
 bounds:[199,80,754,524],

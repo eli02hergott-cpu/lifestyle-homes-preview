@@ -1,5 +1,5 @@
 const plan=tracedPlan("McKenna","../img/2025-02-mckenna-floor-plan-1981.webp",
-"McKenna 2686 with the bonus room furnished as the fourth bedroom. The drawing shows a two-car garage and a separate golf-cart door. Furniture and finishes are illustrative.",[{
+"The two-car garage includes a separate golf-cart door. The upstairs bonus room is furnished for guests. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:13.65,
 bounds:[14,5,639,875],
@@ -21,5 +21,5 @@ openings:[[729,404,729,445],[960,114,1049,114],[1333,402,1333,442],[858,630,891,
 finishes:[["carpet",729,340,888,507],["carpet",776,276,888,340],["carpet",888,365,1179,417],["carpet",1122,272,1233,335],["carpet",1122,335,1333,507],["carpet",1106,417,1179,540],["tile",1024,417,1106,540],["tile",888,417,975,554],["tile",843,554,975,630],["carpet",1024,540,1085,630],["carpet",1085,540,1272,867],["carpet",1179,507,1272,540],["carpet",975,590,1024,630]],
 fixtures:[["down",979,421,1020,590,180],["vanity",948,454,971,549],["wc",851,558,883,590],["tub",937,562,971,626],["tub",1035,421,1102,454],["wc",1029,463,1064,487,90],["vanity",1028,496,1054,536]],
 furniture:[["bed",808,448,180,5],["bed",1275,446,180,5,11172940],["bed",1211,715,-90,6],["plant",1109,835],["plant",1311,364]],
-labels:[["Bedroom 2",808,415],["Bedroom 3",1254,419],["Bath 2",923,494],["Bath 3",1064,474],["Bonus bedroom",1181,706],["Landing",1001,389]]
+labels:[["Bedroom 2",808,415],["Bedroom 3",1254,419],["Bath 2",923,494],["Bath 3",1064,474],["Bonus room",1181,706],["Landing",1001,389]]
 }]);

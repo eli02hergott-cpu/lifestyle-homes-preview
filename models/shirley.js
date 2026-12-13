@@ -1,5 +1,5 @@
 const plan=tracedPlan("Shirley","../img/2025-02-shirley-floor-plan-1171.webp",
-"Four labeled bedrooms plus the bonus room furnished for sleeping. The 2903 sheet shows a shared garage with one front door and a side opening. Furniture and finishes are illustrative.",[{
+"The four-bedroom layout includes an upstairs bonus room furnished for guests. The garage has front and side openings. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.25,
 bounds:[8,10,556,699],

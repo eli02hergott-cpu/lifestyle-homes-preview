@@ -1,5 +1,5 @@
 const plan=tracedPlan("Amber III","../img/2025-02-amber-iii-floor-plan-1800.webp",
-"Three floors with a main-floor primary suite and a second suite upstairs. The drawing includes a powder room in addition to three full baths. The optional fourth full bath is excluded. Furniture and finishes are illustrative.",[{
+"This three-level plan includes two suites and a powder room. The optional fourth full bath is excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:7.25,
 bounds:[5,10,446,463],

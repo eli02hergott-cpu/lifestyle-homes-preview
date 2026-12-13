@@ -2,7 +2,7 @@ const plan = {
   name: 'Hensley',
   file: 'hensley.glb',
   sheet: '../img/2025-02-hensley-floor-plans-1911.webp',
-  description: 'Standard two-car garage, with the optional bonus room and third bath. Furniture and finishes are illustrative.',
+  description: "The two-car plan includes the optional bonus room and third bath. The main floor has 1,954 sq ft and the finished upper level adds 373 sq ft. Furniture and finishes are illustrative.",
   floors: [
     { name:'Main floor', center:[28.4,1.8,-28.25], width:57,depth:57,
       labels:[['Dining',6,44],['Kitchen',6,30],['Great room',22,34],['Primary suite',49,40],

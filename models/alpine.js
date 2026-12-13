@@ -1,5 +1,5 @@
 const plan=tracedPlan("Alpine","../img/2025-02-alpine-floor-plans-3-1800.webp",
-"Alpine 2571 drawing with the bonus room, Bedroom 5 and standard kitchen. The listing gives 2,671 sq ft. The optional sunroom and extended porch are excluded. Furniture and finishes are illustrative.",[{
+"The Alpine 2571 sheet includes Bedroom 5, a bonus room and the standard kitchen. The optional sunroom and extended porch are excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:13.33,
 bounds:[4,6,549,875],

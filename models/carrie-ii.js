@@ -1,5 +1,5 @@
 const plan=tracedPlan("Carrie II","../img/2025-02-carrie-ii-floor-plan-1345.webp",
-"Standard kitchen and primary bath, with the side-entry two-car garage and golf-cart door. The upstairs bonus room is furnished as Bedroom 4. Furniture and finishes are illustrative.",[{
+"The standard kitchen and primary bath are shown with the side-entry garage and golf-cart door. The bonus room is furnished for guests. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:8.92,
 bounds:[26,47,644,539],
@@ -9,7 +9,7 @@ openings:[[413,53,436,53],[517,53,538,53],[59,168,109,168],[175,168,224,168],[23
 finishes:[["wood",32,168,402,394],["wood",32,394,318,442],["wood",32,442,305,465],["carpet",32,168,138,294],["carpet",32,341,138,361],["carpet",32,361,146,465],["tile",32,294,105,341],["wood",402,182,567,284],["carpet",402,53,638,182],["tile",550,53,638,204],["tile",438,182,503,212],["tile",503,182,567,250],["carpet",567,204,638,284],["concrete",402,284,611,531],["concrete",75,465,263,519],["concrete",153,60,305,168]],
 fixtures:[["hearth",142,229,158,257],["tub",36,298,56,338],["wc",59,298,78,317],["vanity",83,298,102,313],["counter",304,172,398,189],["sink",342,173,362,187],["counter",384,223,398,337],["range",384,255,398,277],["fridge",376,310,398,337],["island",326,222,353,292],["vanity",552,71,567,105],["vanity",552,146,566,180],["wc",611,57,632,82],["shower",605,146,635,191],["vanity",442,185,455,209],["wc",476,185,494,206],["washer",543,186,563,205],["washer",543,207,563,226],["counter",545,229,563,246],["sink",547,231,561,244],["steps",445,253,562,281]],
 furniture:[["bed",476,93,0,6],["bed",70,220,90,4.5],["bed",103,419,-90,4.4,11172940],["lounge",231,267,-90],["dining",250,405,0,5],["sofa",223,79,0,7],["plant",280,80],["plant",171,80],["plant",527,161],["stool",315,237],["stool",315,262],["stool",315,286]],
-labels:[["Primary suite",476,115],["Primary bath",589,117],["Closet",601,245],["Family room",220,265],["Dining",249,409],["Kitchen",345,250],["Bedroom 3",84,219],["Bedroom 2",88,411],["Bath 2",70,323],["Laundry",535,225],["Pantry",356,366],["Garage",501,411],["Porch",232,120]],
+labels:[["Primary suite",476,115],["Primary bath",589,117],["Closet",601,245],["Family room",220,265],["Dining",249,409],["Kitchen",345,250],["Bedroom 3",84,219],["Bedroom 2",88,411],["Bath 2",70,323],["Laundry",535,225],["Powder",469,207],["Pantry",356,366],["Garage",501,411],["Porch",232,120]],
 posts:[[192,354]]
 },{
 name:"Bonus level",
@@ -21,5 +21,5 @@ openings:[[1136,329,1136,345,"door"],[1282,335,1282,388],[1282,415,1282,470],[11
 finishes:[["carpet",1136,284,1204,484],["carpet",1204,305,1238,484],["carpet",1238,284,1282,484],["tile",1136,484,1218,531]],
 fixtures:[["down",1184,253,1235,281],["down",1207,282,1235,305],["tub",1140,488,1160,528],["wc",1169,507,1186,528,180],["vanity",1190,515,1215,528]],
 furniture:[["bed",1175,408,90,5],["plant",1263,463],["desk",1261,299,0,3.5]],
-labels:[["Bonus bedroom",1203,406],["Bath 3",1178,503],["Closet",1172,302]]
+labels:[["Bonus room",1203,406],["Bath 3",1178,503],["Closet",1172,302]]
 }]);

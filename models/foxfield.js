@@ -1,5 +1,5 @@
 const plan=tracedPlan("Foxfield","../img/2025-02-foxfield-floor-plans-1534.webp",
-"Includes the upstairs bonus room and unfinished basement. Bath 4 is marked for future plumbing on the basement drawing and is shown without fixtures. Furniture and finishes are illustrative.",[{
+"The upper level includes a bonus room. The unfinished basement shows the location for a future bath, excluded from the bath count. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.52,
 bounds:[1,16,562,599],
@@ -9,7 +9,7 @@ openings:[[25,203,25,233],[25,305,25,335],[80,194,164,194],[232,184,270,145,"doo
 finishes:[["wood",25,194,345,499],["carpet",345,24,552,254],["tile",399,194,552,254],["tile",492,142,552,194],["wood",345,254,482,331],["tile",429,254,482,286],["tile",386,286,482,350],["concrete",482,254,552,350],["concrete",345,331,386,350],["concrete",345,350,552,580],["concrete",345,580,460,590],["tile",123,381,173,432],["deck",24,136,223,194],["concrete",151,499,345,558]],
 fixtures:[["hearth",10,249,38,288],["counter",324,291,342,377],["range",324,324,342,347],["fridge",318,229,342,257],["island",273,292,292,341],["sink",235,247,254,266,45],["steps",60,347,171,378,180],["vanity",126,384,142,406],["wc",126,410,149,426,90],["shower",403,197,428,242],["vanity",463,236,500,251],["vanity",534,167,549,205],["tub",506,211,547,251],["wc",456,262,479,278,-90],["washer",432,329,454,347],["washer",457,329,478,347],["counter",389,331,429,347],["sink",391,333,405,345]],
 furniture:[["bed",417,74,0,6.2],["lounge",121,265,90],["dining",285,192,0,4.4],["dining",275,442,0,5],["desk",44,438,90,6],["sofa",123,160,0,7],["plant",320,50],["plant",319,476]],
-labels:[["Primary suite",418,103],["Primary bath",494,207],["Closet",520,84],["Breakfast",285,186],["Kitchen",282,284],["Laundry",430,309],["Family room",123,260],["Office",91,447],["Dining",275,442],["Foyer",188,455],["Garage",450,457],["Rear porch",129,161],["Deck",266,89]],
+labels:[["Primary suite",418,103],["Primary bath",494,207],["Closet",520,84],["Breakfast",285,186],["Kitchen",282,284],["Laundry",430,309],["Family room",123,260],["Office",91,447],["Powder",145,404],["Dining",275,442],["Foyer",188,455],["Garage",450,457],["Rear porch",129,161],["Deck",266,89]],
 diagonals:[[223,194,232,184],[270,145,279,136],[461,194,466,189],[484,170,492,162],[159,432,173,418]],
 posts:[[28,139],[109,139],[191,139],[210,397],[210,483],[157,552],[218,552],[282,552]],
 polygons:[["wood",223,194,279,136,345,136,345,194],["deck",191,136,191,81,248,24,345,24,345,136,279,136,223,194],["counter",210,270,210,258,248,224,276,243,242,277,242,343,220,343,220,270]]

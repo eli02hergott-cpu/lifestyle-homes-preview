@@ -1,5 +1,5 @@
 const plan=tracedPlan("Daisy","../img/2025-02-daisy-floor-plan-1510.webp",
-"Curved great-room windows, a main-floor primary suite and three bedrooms upstairs. The game room connects to a separate storage room. Furniture and finishes are illustrative.",[{
+"The main floor includes the primary suite and curved great-room windows. The upstairs game room connects to separate storage. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:11.9,
 bounds:[15,22,667,803],

@@ -1,5 +1,5 @@
 const plan=tracedPlan("Brady","../img/2025-02-brady-floor-plans-copy-1800.webp",
-"Standard kitchen with the keeping room and two fireplaces. Unfinished storage is shown beside the upstairs landing. Furniture and finishes are illustrative.",[{
+"The standard kitchen opens to the keeping room. Unfinished storage is shown beside the upstairs landing. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.5,
 bounds:[4,7,568,660],

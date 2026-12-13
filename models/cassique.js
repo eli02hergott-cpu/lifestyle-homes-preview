@@ -1,5 +1,5 @@
 const plan=tracedPlan("Cassique","../img/2025-02-cassique-floor-plan-1551.webp",
-"Includes the optional rear porch and the optional upstairs bath. The bonus room is furnished as Bedroom 4 and the study is shown with a desk. Furniture and finishes are illustrative.",[{
+"The optional rear porch and upstairs bath are included. The study remains an office and the bonus room is furnished for guests. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.95,
 bounds:[9,16,642,732],
@@ -9,7 +9,7 @@ openings:[[106,23,146,23],[16,231,16,257],[16,326,16,352],[80,378,106,378],[216,
 finishes:[["carpet",16,138,197,378],["tile",55,23,197,138],["wood",197,166,469,378],["wood",358,107,469,166],["carpet",469,107,636,407],["tile",507,227,636,286],["wood",469,188,507,347],["wood",55,378,197,577],["wood",197,378,398,500],["wood",277,500,398,519],["wood",398,340,469,485],["wood",469,407,571,485],["tile",436,340,469,419],["tile",507,407,571,485],["carpet",571,407,636,485],["wood",86,577,165,588],["concrete",398,485,636,705],["concrete",518,705,636,725],["concrete",197,500,277,540],["concrete",197,28,358,166],["concrete",358,28,366,107]],
 fixtures:[["shower",58,39,93,83],["tub",99,26,152,59],["wc",165,26,185,50],["vanity",58,91,74,135],["vanity",178,91,194,135],["hearth",177,255,211,290],["counter",58,381,77,452],["sink",60,391,75,407],["counter",449,223,466,293],["range",449,246,466,271],["sink",371,239,394,254,45],["fridge",361,307,386,337],["vanity",439,343,466,360],["wc",440,394,464,416,180],["vanity",510,230,526,283],["tub",575,230,622,254],["wc",606,258,632,280,-90],["washer",548,411,568,433],["washer",548,435,568,457],["counter",548,459,568,481],["sink",549,460,567,480],["steps",472,350,504,445,180]],
 furniture:[["bed",61,287,90,6.3],["lounge",279,265,-90],["dining",337,449,90,6],["dining",415,161,90,5],["bed",593,167,-90,4.7],["bed",577,331,0,4.6,11172940],["desk",84,517,90,6],["sofa",167,515,-90,5],["sofa",272,57,0,7],["plant",342,50],["plant",144,227],["plant",618,381],["plant",217,192]],
-labels:[["Primary suite",95,297],["Primary bath",124,95],["Great room",278,279],["Study",127,516],["Kitchen",413,273],["Dining",340,444],["Breakfast",414,164],["Foyer",233,453],["Laundry",542,445],["Garage",515,589],["Bedroom 2",570,348],["Bedroom 3",570,167],["Bath 2",564,251],["Porch",270,108]],
+labels:[["Primary suite",95,297],["Primary bath",124,95],["Great room",278,279],["Study",127,516],["Kitchen",413,273],["Dining",340,444],["Breakfast",414,164],["Foyer",233,453],["Laundry",542,445],["Powder",450,376],["Garage",515,589],["Bedroom 2",570,348],["Bedroom 3",570,167],["Bath 2",564,251],["Porch",270,108]],
 diagonals:[[492,173,507,188]],
 posts:[[277,32],[361,32],[276,378],[354,378],[197,455],[276,455]],
 polygons:[["counter",358,248,389,218,418,218,418,247,398,247,379,265,379,307,358,307]]
@@ -23,5 +23,5 @@ openings:[[1315,243,1315,303],[1202,340,1228,340,"door"]],
 finishes:[["carpet",1047,206,1235,305],["carpet",1047,305,1158,340],["carpet",1196,305,1235,340],["carpet",1235,230,1315,316],["carpet",1047,340,1105,379],["tile",1105,340,1158,425]],
 fixtures:[["down",1161,305,1193,445,180],["tub",1108,397,1155,422],["wc",1109,372,1134,390,90],["vanity",1138,344,1155,371]],
 furniture:[["bed",1118,250,0,5],["desk",1287,271,-90,5],["plant",1218,225]],
-labels:[["Bonus bedroom",1155,275],["Bath 3",1131,385]]
+labels:[["Bonus room",1155,275],["Bath 3",1131,385]]
 }]);

@@ -1,5 +1,5 @@
 const plan=tracedPlan("Brookstone III","../img/2025-02-brookstone-iii-floorplans-1-1800.webp",
-"Six-bedroom layout with the standard kitchen and rear patio. The playroom and laundry are upstairs. Furniture and finishes are illustrative.",[{
+"The six-bedroom layout includes the standard kitchen and rear patio. The playroom and laundry are upstairs. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.35,
 bounds:[154,5,740,561],

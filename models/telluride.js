@@ -1,5 +1,5 @@
 const plan=tracedPlan("Telluride","../img/2025-02-telluride-floor-plan-1895.webp",
-"Telluride 3864 with a primary suite on each level. The listing gives 3,483 sq ft. The space under the stairs is shown as a coat closet without the optional basement. Furniture and finishes are illustrative.",[{
+"The Telluride 3864 plan has a primary suite on each level. The space beneath the stairs is a coat closet in this version without a basement. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:12.85,
 bounds:[80,38,687,929],

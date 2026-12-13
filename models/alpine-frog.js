@@ -1,5 +1,5 @@
 const plan=tracedPlan("Alpine with FROG","../img/2025-02-alpine-floor-plans-1-2072.webp",
-"Alpine 1591 sheet with the finished room over the garage and optional third bath. The drawing shows a two-car garage without a separate golf-cart bay. The bonus room serves as the fourth bedroom. Furniture and finishes are illustrative.",[{
+"The Alpine 1591 sheet shows an alternate first floor for the finished room over the garage. That layout has 1,624 sq ft downstairs and 295 sq ft upstairs, including Bath 3. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.5,
 bounds:[207,6,638,690],
@@ -9,7 +9,7 @@ openings:[[235,13,297,13],[212,53,212,82],[319,53,319,82],[323,120,342,139,"door
 finishes:[["wood",212,13,319,386],["wood",319,143,491,347],["wood",319,347,463,419],["wood",414,419,498,487],["wood",463,310,519,347],["wood",498,410,519,435],["carpet",451,13,630,143],["carpet",491,143,630,291],["tile",491,210,630,291],["tile",569,143,630,210],["carpet",519,291,630,435],["wood",491,291,519,310],["tile",463,347,519,435],["tile",319,347,390,419],["carpet",498,435,630,555],["concrete",212,386,319,459],["concrete",212,459,414,682],["wood",319,419,414,459],["concrete",414,487,498,546],["deck",319,13,451,143]],
 fixtures:[["counter",215,197,235,314],["range",215,242,235,268],["fridge",215,315,240,345],["island",296,187,319,312],["island",272,187,296,218],["sink",298,221,317,249],["washer",329,395,353,415],["washer",356,395,381,415],["steps",322,423,412,456,180],["shower",496,214,526,254],["vanity",613,175,629,236],["wc",497,267,520,283,90],["tub",570,258,625,287],["vanity",468,351,485,376],["wc",475,384,497,399,90],["tub",468,408,518,432]],
 furniture:[["dining",266,102,0,5.4],["lounge",407,246,90],["bed",540,63,0,6.2],["bed",574,333,0,4.5],["bed",588,500,-90,4.5,11172940],["sofa",385,48,0,7],["plant",337,40],["plant",472,33],["plant",473,164],["plant",298,37]],
-labels:[["Dining",267,100],["Rear porch",386,79],["Primary suite",542,79],["Closet",531,175],["Primary bath",572,230],["Bedroom 2",576,352],["Bedroom 5",566,493],["Bath 2",494,388],["Family room",400,250],["Kitchen",266,264],["Laundry",355,383],["Garage",313,557],["Foyer",453,458],["Porch",455,518]],
+labels:[["Dining",267,100],["Rear porch",386,79],["Primary suite",542,79],["Closet",531,175],["Primary bath",572,230],["Bedroom 2",576,352],["Study / bedroom",566,493],["Bath 2",494,388],["Family room",400,250],["Kitchen",266,264],["Laundry",355,383],["Garage",313,557],["Foyer",453,458],["Porch",455,518]],
 diagonals:[[556,210,569,194],[319,117,323,120],[342,138,346,143]]
 },{
 name:"Bonus room",

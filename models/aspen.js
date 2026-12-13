@@ -1,5 +1,5 @@
 const plan=tracedPlan("Aspen","../img/2025-02-aspen-floor-plan-1-2600.webp",
-"Aspen 1635 sheet with the optional fourth bedroom, third bath and bonus room upstairs. The main floor uses the standard primary bath and rear porch. Furniture and finishes are illustrative.",[{
+"The Aspen 1635 plan includes 607 additional heated sq ft upstairs for the optional fourth bedroom, third bath and finished bonus room. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:14.95,
 bounds:[90,8,681,1024],

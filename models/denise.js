@@ -1,5 +1,5 @@
 const plan=tracedPlan("Denise","../img/2025-02-denise-floor-plans-1682.webp",
-"Four main-floor bedrooms including the study, plus the bonus room and its full bath. This drawing shows 4½ baths in total. The listing gives 3½. Furniture and finishes are illustrative.",[{
+"The study serves as Bedroom 4. The three full baths include the bath off the upstairs bonus room. The powder room is downstairs. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.1,
 bounds:[8,14,658,836],

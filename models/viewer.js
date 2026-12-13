@@ -3,6 +3,37 @@ const el=id=>document.getElementById(id);
 const stage=el('stage');
 const layerNames={furniture:'Furniture',labels:'Room names',walls:'Walls',openings:'Doors & windows',fixtures:'Fixtures & stairs',floors:'Floor finishes'};
 const shown={};
+const room=document.createElement('select');
+room.id='room';
+room.setAttribute('aria-label','Zoom to a room on this floor');
+const navigation=document.createElement('div');
+navigation.id='navigate';
+const reset=document.createElement('button');
+reset.textContent='Fit floor';
+reset.id='fit';
+navigation.append(room,reset);
+stage.append(navigation);
+
+function listRooms(){
+  const labels=plan.floors[active].labels;
+  room.replaceChildren(new Option('Find room…',''));
+  const count=new Map();
+  for(const [i,[name]] of labels.entries()){
+    const n=(count.get(name)||0)+1;
+    count.set(name,n);
+    room.add(new Option(name+(n>1?' '+n:''),String(i)));
+  }
+}
+function fitFloor(){
+  room.value='';
+  frame(direction);
+}
+reset.onclick=fitFloor;
+room.onchange=()=>frame(direction);
+function selectView(view){
+  direction=view;
+  document.querySelectorAll('.views button').forEach(b=>b.setAttribute('aria-pressed',b.id===view));
+}
 let active=0, direction='angle', pending=false;
 const scene=new THREE.Scene();
 const levels=plan.floors.map((f,i)=>{
@@ -14,7 +45,7 @@ const levels=plan.floors.map((f,i)=>{
   }
   const button=document.createElement('button');
   button.textContent=f.name;
-  button.onclick=()=>{active=i;update();frame(direction)};
+  button.onclick=()=>{active=i;listRooms();update();fitFloor()};
   el('levels').appendChild(button);
   return groups;
 });
@@ -34,7 +65,7 @@ function request(){
       const x=(p.x+1)*stage.clientWidth/2,y=(1-p.y)*stage.clientHeight/2;
       chip.style.left=x+'px';chip.style.top=y+'px';
       const w=chip.offsetWidth/2+2,h=chip.offsetHeight/2+2;
-      const collides=occupied.some(q=>Math.abs(q.x-x)<q.w+w&&Math.abs(q.y-y)<q.h+h);
+      const collides=x<w||y<h||x>stage.clientWidth-w||y>stage.clientHeight-h||occupied.some(q=>Math.abs(q.x-x)<q.w+w&&Math.abs(q.y-y)<q.h+h);
       chip.style.visibility=collides?'hidden':'visible';
       if(!collides)occupied.push({x,y,w,h});
     }
@@ -78,10 +109,23 @@ function frame(view) {
     bounds.expandByPoint(point.applyMatrix4(camera.matrixWorldInverse));
   }
   const extent=bounds.getSize(new THREE.Vector3());
-  const inset=stage.clientWidth<650?Math.min(58,stage.clientHeight*.21):0;
+  // Keep the drawing between the floor tabs and room picker on small screens.
+  const compact=stage.clientWidth<680||stage.clientHeight<500;
+  const inset=compact?Math.min(118,stage.clientHeight*.38):0;
   const h=Math.max(extent.y/(1-inset/stage.clientHeight),extent.x/aspect)*.55;
   camera.left=-h*aspect;camera.right=h*aspect;camera.top=h;camera.bottom=-h;
-  camera.setViewOffset(stage.clientWidth,stage.clientHeight,0,-inset/2,stage.clientWidth,stage.clientHeight);
+  camera.setViewOffset(stage.clientWidth,stage.clientHeight,0,0,stage.clientWidth,stage.clientHeight);
+  if(room.value!==''){
+    const [name,x,z]=floor.labels[Number(room.value)];
+    const target=new THREE.Vector3(x,center.y,-z);
+    camera.position.add(target.clone().sub(center));
+    controls.target.copy(target);
+    const span=/garage|basement|storage|porch/i.test(name)?34:
+      /bath|closet|laundry|pantry|powder/i.test(name)?14:23;
+    camera.zoom=THREE.MathUtils.clamp(2*h*Math.min(aspect,1-inset/stage.clientHeight)/span,1,controls.maxZoom);
+    controls.update();
+  }
+  selectView(view);
   camera.updateProjectionMatrix();
   request();
 }
@@ -141,7 +185,7 @@ async function start(){
     label.append(input,name);el('layers').appendChild(label);
   }
   for(const button of document.querySelectorAll('.views button')){
-    button.onclick=()=>{frame(button.id);document.querySelectorAll('.views button').forEach(b=>b.setAttribute('aria-pressed',b===button))};
+    button.onclick=()=>frame(button.id);
   }
   for(const [id,factor] of [['in',1.25],['out',.8]])el(id).onclick=()=>{
     camera.zoom=THREE.MathUtils.clamp(camera.zoom*factor,.5,8);
@@ -150,10 +194,12 @@ async function start(){
   function size(){
     renderer.setSize(stage.clientWidth,stage.clientHeight,false);frame(direction);
   }
+  listRooms();
   new ResizeObserver(size).observe(stage);
-  size();update();el('angle').click();el('loading').remove();
+  size();update();el('loading').remove();
 }
 start().catch(error=>{
   console.error(error);
+  navigation.hidden=true;
   el('loading').textContent='3D unavailable. Open the original floor plan below.';
 });

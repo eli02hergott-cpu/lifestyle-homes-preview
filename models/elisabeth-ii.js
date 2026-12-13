@@ -1,5 +1,5 @@
 const plan=tracedPlan("Elisabeth II","../img/2025-02-elisabeth-ii-floor-plan-scaled-1920.webp",
-"Elevation A with the golf-cart bay and an upstairs bonus room with Bath 3. Furniture and finishes are illustrative.",[{
+"Elevation A includes the golf-cart bay, upstairs bonus room and third bath. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.82,
 bounds:[6,4,661,573],

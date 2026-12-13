@@ -1,5 +1,5 @@
 const plan=tracedPlan("Morgan III","../img/2025-02-morgan-iii-fpls-scaled-2560.webp",
-"The bonus room is furnished as a fourth bedroom with optional Bath 3. The main floor includes the two-car garage with golf-cart parking. Furniture and finishes are illustrative.",[{
+"The bonus room includes optional Bath 3. The two-car garage has a golf-cart door. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:13.85,
 bounds:[10,10,645,1037],

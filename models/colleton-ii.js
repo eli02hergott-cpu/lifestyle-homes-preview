@@ -1,5 +1,5 @@
 const plan=tracedPlan("Colleton II","../img/2025-02-colleton-ii-floorplans-1-1800.webp",
-"Six bedrooms upstairs with a central laundry. The main floor shows the standard kitchen and open rear patio. Furniture and finishes are illustrative.",[{
+"The main floor includes the three-car garage, standard kitchen and open rear patio. All six bedrooms are upstairs. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.9,
 bounds:[1,1,571,558],

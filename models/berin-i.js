@@ -1,5 +1,5 @@
 const plan=tracedPlan("Berin I","../img/2025-02-berin-1-and-2-floor-plans-1575.webp",
-"Two-car version with Bedroom 4 in the flex room and the optional third bath upstairs. Basement excluded. Furniture and finishes are illustrative.",[{
+"The two-car layout includes Bedroom 4 in the flex room and the optional upstairs bath. The basement is excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:8.05,
 bounds:[66,37,530,602],

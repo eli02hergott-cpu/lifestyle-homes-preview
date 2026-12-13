@@ -1,5 +1,5 @@
 const plan=tracedPlan("Inverness","../img/2025-02-inverness-ii-floor-plan-1529.webp",
-"Choose either upstairs layout. Open bonus follows the website drawing. Bonus + bath follows the 3,104 sq ft builder plan with the third full bath and a fourth bed. Furniture and finishes are illustrative.",[{
+"The 3,104 sq ft plan includes the upstairs bonus room with Bath 3. Select Open bonus to compare the alternate layout without that bath. Furniture and finishes are illustrative.",[{
 name:"Main",
 scale:9.5,
 bounds:[10,9,647,769],
@@ -34,5 +34,5 @@ openings:[[48,211,48,243],[48,326,48,360],[295,117,295,147],[295,271,295,303],[1
 finishes:[["carpet",111,121,233,422],["carpet",48,207,111,247],["carpet",48,321,111,365],["carpet",233,97,295,321],["carpet",189,97,233,152],["tile",233,152,295,247]],
 fixtures:[["down",114,45,147,120],["vanity",276,155,292,188],["wc",266,192,292,214,-90],["tub",237,219,287,244]],
 furniture:[["bed",172,375,180,5],["desk",276,285,-90,4],["plant",130,187]],
-labels:[["Bonus bedroom",170,324],["Bath 3",265,199]]
+labels:[["Bonus room",170,324],["Bath 3",265,199]]
 }]);

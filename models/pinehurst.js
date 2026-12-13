@@ -1,5 +1,5 @@
 const plan=tracedPlan("Pinehurst","../img/2025-02-pinehurst-floor-plan-1548.webp",
-"Three bedrooms and a separate upstairs bonus room. The foyer and family room are open to the second floor. Furniture and finishes are illustrative.",[{
+"The bonus room is separate from the three bedrooms. The family room and foyer are open to the second floor. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:11.95,
 bounds:[9,1,658,525],

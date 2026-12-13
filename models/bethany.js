@@ -1,5 +1,5 @@
 const plan=tracedPlan("Bethany","../img/2025-02-bethany-floor-plan-1578.webp",
-"Standard four-bedroom, two-bath layout with the front porch. The alternate shared bath, bonus room and basement are excluded. Furniture and finishes are illustrative.",[{
+"The four-bedroom plan includes the front porch and standard second bath. The bonus room and basement are excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.4,
 bounds:[335,10,890,600],

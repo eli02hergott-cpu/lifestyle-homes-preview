@@ -1,5 +1,5 @@
 const plan=tracedPlan("General","../img/site-plans-general-4236-fpls-2600.webp",
-"Two-car version with a downstairs suite, four upstairs bedrooms and a sixth bedroom in the game room. The optional basement and sunroom are excluded. Furniture and finishes are illustrative.",[{
+"The upstairs game room serves as Bedroom 6. The two-car garage and standard kitchen are shown without the optional basement or sunroom. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:7.98,
 bounds:[54,20,510,572],

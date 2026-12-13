@@ -1,5 +1,5 @@
 const plan=tracedPlan("Sierra","../img/2025-02-sierra-floorplan-1282.webp",
-"Sierra 2531 sheet with five bedrooms and the upstairs loft. The listing gives 2,493 sq ft. The optional unfinished basement is excluded. Furniture and finishes are illustrative.",[{
+"The five-bedroom plan includes the upstairs loft. The optional unfinished basement is excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:9.2,
 bounds:[178,10,553,618],

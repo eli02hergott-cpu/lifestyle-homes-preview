@@ -1,5 +1,5 @@
 const plan=tracedPlan("Greeley","../img/2025-02-greeley-floor-plan-1800.webp",
-"Greeley 3483 shows four bedrooms and a main-floor office with a closet. The listing gives five bedrooms and 3,484 sq ft. Furniture and finishes are illustrative.",[{
+"The main-floor office has a closet. Bedrooms 2, 3 and 4 are upstairs. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:11.8,
 bounds:[1,14,672,856],

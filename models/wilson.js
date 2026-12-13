@@ -1,5 +1,5 @@
 const plan=tracedPlan("Wilson","../img/2025-02-wilson-fpls-1800.webp",
-"Main floor and walkout basement with three downstairs bedrooms, game and media rooms, and unconditioned storage. Furniture and finishes are illustrative.",[{
+"The walkout basement includes three bedrooms and the game and media rooms. Unconditioned storage is separate. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.86,
 bounds:[724,0,1350,642],

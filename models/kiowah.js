@@ -1,5 +1,5 @@
 const plan=tracedPlan("Kiowah","../img/2025-02-kiowah-floor-plan-1368.webp",
-"Single-level layout with a separate office, covered rear porch and three-car side-entry garage. The optional outdoor fireplace is excluded. Furniture and finishes are illustrative.",[{
+"The single-level plan includes a separate office, covered rear porch and side-entry garage. The optional outdoor fireplace is excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:17.85,
 bounds:[19,20,1016,1332],

@@ -1,5 +1,5 @@
 const plan=tracedPlan("Hudson","../img/2025-02-hudson-floor-plan-1800.webp",
-"Hudson 3178 with the bonus room and two-story great room. The drawing shows three full baths plus a powder room. The optional loft, deck, extra garage and basement are excluded. Furniture and finishes are illustrative.",[{
+"The plan includes the bonus room and two-story great room. The optional loft, deck, extra garage and basement are excluded. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:8.7,
 bounds:[104,73,580,544],

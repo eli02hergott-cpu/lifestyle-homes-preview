@@ -1,5 +1,5 @@
 const plan=tracedPlan("Firestone","../img/2025-02-firestone-floor-plan-1800.webp",
-"Firestone 2551 with the two-car garage shown on the drawing. The listing says three cars. Bedroom 2 is downstairs. The basement shows unfinished space and proposed plumbing. Furniture and finishes are illustrative.",[{
+"The two-car plan includes Bedroom 2 downstairs. The unfinished basement shows a future bath location. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:10.27,
 bounds:[175,3,652,572],
@@ -33,7 +33,7 @@ h:[[770,512,520,581,590,618,643,672,691,736,754,786,852,914,958],[749,691,736],[
 v:[[512,770,1134],[630,770,835,888,1007,1037,1134],[691,749,770],[736,749,770],[698,951,1057],[737,990,1134],[798,770,913,946,951],[865,899,928,956,990],[958,770,990],[808,951,955,985,990]],
 openings:[[521,770,580,770],[591,770,617,770,"door"],[644,770,671,770],[755,770,785,770],[853,770,913,770,"door"],[666,1134,697,1134,"door"]],
 finishes:[["concrete",512,770,958,990],["concrete",512,990,737,1134],["concrete",691,749,736,770],["concrete",511,645,638,770],["concrete",849,740,918,770]],
-fixtures:[["steps",701,991,735,1094,180],["tub",929,927,954,977],["vanity",869,970,895,986],["wc",903,958,922,986,180]],
+fixtures:[["steps",701,991,735,1094,180]],
 furniture:[],
 labels:[["Unfinished basement",738,871],["Mechanical",563,1067],["Bath rough-in",918,950]]
 }]);

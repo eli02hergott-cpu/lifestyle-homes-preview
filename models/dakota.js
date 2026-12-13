@@ -1,5 +1,5 @@
 const plan=tracedPlan("Dakota","../img/2025-02-dakota-floor-plan-1800.webp",
-"Dakota I 2530 drawing with Bedroom 5 above the primary suite and an open great room. The listing gives four bedrooms. Furniture and finishes are illustrative.",[{
+"The Dakota I drawing places Bedroom 5 above the primary suite and leaves the great room open above. Furniture and finishes are illustrative.",[{
 name:"Main floor",
 scale:12.43,
 bounds:[5,20,655,600],

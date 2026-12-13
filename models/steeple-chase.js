@@ -1,5 +1,5 @@
 const plan=tracedPlan('Steeple Chase','../img/2025-03-clairborne-a-steeple-chase-fp-2000.webp',
-  'Elevation A with the flex room furnished as bedroom 3. The upstairs bonus options are excluded. Furniture and finishes are illustrative.',[{
+  "Elevation A uses the flex room as Bedroom 3. The optional upper floor is excluded. Furniture and finishes are illustrative.",[{
   name:'Main floor',scale:13.55,bounds:[30,115,776,710],
   h:[[121,33,137,183,278,323,342,583,632,723,773],[229,342,454,541,583],
     [241,33,67,112,120],[307,120,289,333,341],[362,33,109,142,220],[409,33,230,271,289,334,341],
