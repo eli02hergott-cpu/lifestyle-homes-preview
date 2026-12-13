@@ -75,7 +75,7 @@ function frame(view) {
   camera.updateProjectionMatrix();
   request();
 }
-function oak(){
+function oakFloorTexture(){
   const c=document.createElement('canvas');c.width=c.height=512;
   const g=c.getContext('2d');
   for(let row=0;row<24;row++) for(let j=-1;j<=1;j++){
@@ -87,7 +87,7 @@ function oak(){
   const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.wrapS=t.wrapT=THREE.RepeatWrapping;return t;
 }
 function loadModel(root){
-  const texture=oak();
+  const texture=oakFloorTexture();
   for(const node of [...root.children]){
     const key=node.name.includes('walls')||node.name.includes('columns')?'walls':node.name.includes('openings')?'openings':node.name.includes('floors')?'floors':'fixtures';
     levels[node.name.startsWith('f2_')?1:0][key].add(node);
