@@ -1,0 +1,39 @@
+@font-face{font-family:Figtree;src:url(../_astro/figtree-latin-wght-normal.D_ZTVpCC.woff2)}
+@font-face{font-family:Cormorant;src:url(../_astro/cormorant-latin-wght-normal.D7itQ8IL.woff2)}
+*{box-sizing:border-box}
+body{margin:0;background:#fcfbf8;color:#1b2328;font:15px/1.45 Figtree,system-ui,sans-serif}
+main{height:100dvh;display:grid;grid-template-columns:minmax(0,1fr) clamp(254px,23vw,308px)}
+#stage{position:relative;min-height:0;overflow:hidden;background:radial-gradient(ellipse,#fafaf6,#e5e7df)}
+canvas{display:block;width:100%;height:100%}
+#levels,#zoom{position:absolute;display:flex;gap:3px;padding:4px;border-radius:7px;background:#fff;box-shadow:0 2px 12px #20201b14}
+#levels{left:14px;top:14px}
+#zoom{right:14px;bottom:14px}
+#zoom button{font-size:22px;width:41px}
+button{font:600 14px Figtree,system-ui;color:inherit;border:none;background:transparent;padding:0 13px;min-height:40px;border-radius:4px;cursor:pointer}
+button:hover{background:#eeeae4}
+button[aria-pressed=true]{background:#801e26;color:white}
+#loading{position:absolute;inset:0;display:grid;place-content:center;pointer-events:none;background:#f7f6ef}
+#labels{position:absolute;inset:0;pointer-events:none}
+#labels span{position:absolute;white-space:nowrap;font-size:12px;font-weight:600;transform:translate(-50%,-50%);background:#fffffff0;box-shadow:0 2px 6px #20201b20;border-radius:4px;padding:3px 7px}
+aside{border-left:1px solid #d9dcd5;padding:clamp(16px,2vw,32px);overflow:auto;display:flex;flex-direction:column;gap:20px}
+header span{font-weight:700;color:#801e26;text-transform:uppercase;font-size:11px;letter-spacing:.15em}
+h1{font:600 40px/1 Cormorant,Georgia,serif;margin:6px 0 0}
+.views,#layers{display:grid;gap:6px}
+.views{grid-template-columns:1fr 1fr}
+.views button{border:1px solid #dedfd9;padding-inline:6px}
+label{display:flex;align-items:center;gap:9px;cursor:pointer;min-height:30px}
+input{width:17px;height:17px;accent-color:#801e26;margin:0}
+p{margin:0;color:#485654;font-size:14px}
+a{color:#801e26;font-weight:600;text-underline-offset:4px}
+.guide{font-size:13px;border-top:1px solid #dedfd9;padding-top:16px}
+@media(max-width:760px){
+ main{grid-template-columns:1fr;grid-template-rows:minmax(310px,70dvh) 1fr}
+ aside{padding:14px;gap:12px;border-left:0;border-top:1px solid #ddd}
+ header{display:none}
+ .views{grid-template-columns:repeat(4,1fr)}
+ .views button{font-size:13px;padding:0 2px}
+ #layers{grid-template-columns:1fr 1fr;font-size:14px}
+ #labels span{font-size:10px;padding:2px 4px}
+ #levels{top:8px;left:8px}
+ #zoom{bottom:8px;right:8px}
+}
