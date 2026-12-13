@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kirkwood · Furnished 3D plan | Lifestyle Homes</title>
+<link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<main>
+  <div id="stage">
+    <div id="labels"></div>
+    <div id="levels" role="group" aria-label="Floor"></div>
+    <div id="zoom"><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button></div>
+    <div id="loading" role="status">Loading the floor plan…</div>
+  </div>
+  <aside>
+    <header><span>Furnished floor plan</span><h1>Kirkwood</h1></header>
+    <div class="views" role="group" aria-label="Camera">
+      <button id="angle">3D view</button><button id="top">Overhead</button>
+      <button id="front">Front</button><button id="back">Rear</button>
+    </div>
+    <div id="layers"></div>
+    <p id="description"></p>
+    <a id="drawing" href="../img/2025-02-kirkwood-ii-floor-plan-1345.webp" target="_blank" rel="noopener">Original floor plan ↗</a>
+    <p class="guide">Drag to rotate. Pinch or scroll to zoom. Use two fingers or right-drag to pan.</p>
+  </aside>
+</main>
+<script src="lib/three.min.js"></script>
+<script src="lib/OrbitControls.js"></script>
+<script src="lib/GLTFLoader.js"></script>
+<script src="lib/RoundedBoxGeometry.js"></script>
+<script src="interiors.js"></script>
+<script src="layout.js"></script>
+<script src="kirkwood.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
