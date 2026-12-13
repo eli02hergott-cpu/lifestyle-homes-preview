@@ -55,11 +55,12 @@ function tracedPlan(name,sheet,description,drawings){
     }
     // Beveled bays and non-rectangular porches follow the same drawing coordinates.
     for(const [kind,...points] of d.polygons||[]){
+      const counter=kind==='counter';
       const shape=new THREE.Shape();
       for(let i=0;i<points.length;i+=2)shape[i?'lineTo':'moveTo'](points[i]*u,-points[i+1]*u);
       const slab=new THREE.ExtrudeGeometry(shape,{depth:.37,bevelEnabled:false});
       slab.rotateX(-Math.PI/2);
-      const color=new THREE.Color(finishes[kind]).convertSRGBToLinear();
+      const color=new THREE.Color(counter?0xd9d0bf:finishes[kind]).convertSRGBToLinear();
       const material=new THREE.MeshStandardMaterial({color});
       if(kind==='wood'){
         material.color.set(0xffffff);material.map=oakTexture;
@@ -68,8 +69,15 @@ function tracedPlan(name,sheet,description,drawings){
       }
       const floor=new THREE.Mesh(slab,material);
       floor.receiveShadow=true;
-      floor.position.y=-.389;
-      level.floors.add(floor);
+      if(counter){
+        floor.scale.y=2.88/.37;
+        const cap=new THREE.Mesh(slab,new THREE.MeshStandardMaterial({color:new THREE.Color(0xf4f1eb).convertSRGBToLinear()}));
+        cap.position.y=2.88;cap.scale.y=.15/.37;
+        level.fixtures.add(floor,cap);
+      }else{
+        floor.position.y=-.389;
+        level.floors.add(floor);
+      }
     }
     for(const [kind,a,b,c,e,rot=0] of d.fixtures){
       const x=(a+c)*u/2,z=(b+e)*u/2,w=(c-a)*u,l=(e-b)*u;
@@ -86,6 +94,9 @@ function tracedPlan(name,sheet,description,drawings){
             drum(g,0xe3eeea,q*(vertical?0:w),3.08,q*(vertical?l:0),.57,.04);
           }
         }
+      }else if(kind==='sink'&&rot){
+        box(g,metal,0,3.06,0,w,.055,l);
+        box(g,0xd5e1df,0,3.11,0,w-.25,.045,l-.25);
       }else if(kind==='sink'){
         p(a,b,c,e,3.035,.055,metal);
         p(a+2,b+2,c-2,e-2,3.09,.03,0xd5e1df);
