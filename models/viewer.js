@@ -59,19 +59,25 @@ function request(){
   requestAnimationFrame(()=>{
     pending=false;
     renderer.render(scene,camera);
+    const chips=el('labels').children;
+    if(!chips.length)return;
+    // Read all sizes before moving any label to avoid a layout per room.
+    const width=stage.clientWidth,height=stage.clientHeight;
+    const sizes=Array.from(chips,chip=>({chip,w:chip.offsetWidth/2+2,h:chip.offsetHeight/2+2}));
     const occupied=[];
-    for(const chip of el('labels').children){
+    for(const {chip,w,h} of sizes){
       const p=chip.point.clone().project(camera);
-      const x=(p.x+1)*stage.clientWidth/2,y=(1-p.y)*stage.clientHeight/2;
+      const x=(p.x+1)*width/2,y=(1-p.y)*height/2;
       chip.style.left=x+'px';chip.style.top=y+'px';
-      const w=chip.offsetWidth/2+2,h=chip.offsetHeight/2+2;
-      const collides=x<w||y<h||x>stage.clientWidth-w||y>stage.clientHeight-h||occupied.some(q=>Math.abs(q.x-x)<q.w+w&&Math.abs(q.y-y)<q.h+h);
+      const collides=x<w||y<h||x>width-w||y>height-h||occupied.some(q=>Math.abs(q.x-x)<q.w+w&&Math.abs(q.y-y)<q.h+h);
       chip.style.visibility=collides?'hidden':'visible';
       if(!collides)occupied.push({x,y,w,h});
     }
   });
 }
 function update(){
+  // Floors and layer visibility change shadow casters. Camera motion does not.
+  renderer.shadowMap.needsUpdate=true;
   levels.forEach((level,i)=>{
     level.root.visible=i===active;
     el('levels').children[i].setAttribute('aria-pressed',i===active);
@@ -162,6 +168,11 @@ async function start(){
   renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
   renderer.outputEncoding=THREE.sRGBEncoding;
   renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  renderer.shadowMap.autoUpdate=false;
+  renderer.domElement.addEventListener('webglcontextrestored',()=>{
+    renderer.shadowMap.needsUpdate=true;
+    request();
+  });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
   stage.prepend(renderer.domElement);
   controls=new THREE.OrbitControls(camera,renderer.domElement);
