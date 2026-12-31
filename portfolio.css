@@ -173,3 +173,47 @@ html:has(dialog.lb[open]) { overflow:hidden; }
 @media (min-width:801px) and (max-width:1100px) {
   .comm-grid > div:not(.lead) .comm-card { aspect-ratio:1.1; }
 }
+
+.plan-actions, .view-links {
+  display:flex; align-items:center; flex-wrap:wrap; gap:4px 16px;
+  font:600 .91rem/1.3 var(--sans); color:var(--brand);
+}
+.plan-actions { justify-content:space-between; padding:0 26px 12px; }
+.plan-actions a, .view-links a { display:inline-flex; align-items:center; min-height:44px; text-decoration:none; color:inherit; }
+.plan-actions a:hover, .view-links a:hover { text-decoration:underline; text-underline-offset:4px; }
+.plan-actions a + a, .view-links a:first-of-type {
+  padding:0 13px; border-radius:24px; background:var(--brand-50);
+}
+.plan-views { min-width:0; }
+.view-links { margin-top:12px; }
+.view-links span, .photo-position, .shot-name {
+  font:700 .73rem/1.4 var(--sans); text-transform:uppercase; letter-spacing:.105em;
+}
+.view-links span { color:var(--ink-2); margin-right:auto; }
+#photos, #explore { scroll-margin-top:calc(var(--header-h) + 20px); }
+.shot-name {
+  position:absolute; left:12px; bottom:12px; padding:8px 12px;
+  color:white; background:rgb(22 36 44 / 90%); border-radius:var(--radius);
+}
+.photo-position { color:var(--brass); }
+.lb [data-lb-cap] a { display:inline-block; margin-left:14px; color:white; text-underline-offset:4px; font-weight:700; }
+.lb[open] figure:has(.photo-position) img, .lb[open] figure:has([data-lb-cap] a) img { max-height:calc(100dvh - 210px); }
+@media (min-width:701px) {
+  #photos .plan-shots { grid-auto-flow:row; grid-template-columns:repeat(var(--columns), minmax(0,1fr)); }
+  #photos .plan-shot:first-child:nth-last-child(2) { aspect-ratio:1.5; }
+}
+@media (min-width:1140px) {
+  main .filters[data-filters]:has(#f-photos) { grid-template-columns:1.35fr .8fr .8fr 1.1fr 1fr 1fr; }
+}
+@media (min-width:701px) and (max-width:1139px) {
+  main .filters[data-filters]:has(#f-photos) { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media (max-width:700px) {
+  .view-links { gap:8px; justify-content:space-between; }
+  .view-links span { width:100%; }
+  .plan-actions { padding-inline:16px; }
+  .lb [data-lb-cap] a { margin:4px 8px; }
+}
+@media (max-width:600px) {
+  main .filters[data-filters]:has(#f-photos) .field:last-child { grid-column:1/-1; }
+}
